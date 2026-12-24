@@ -64,7 +64,7 @@ If you have two boards, power only one at a time. They use the same WiFi name.
 | Folder | What it is |
 |---|---|
 | `C3_heart_app/` | The app described here |
-| `C3_heartbeat/` | An earlier, simpler version for the INMP441 digital microphone (SCK to GPIO 4, WS to GPIO 5, SD to GPIO 6) |
+| `C3_heartbeat/` | An earlier, simpler version for the INMP441 digital microphone (SCK to GPIO 4, WS to GPIO 5, SD to GPIO 6, L/R to GND) |
 | `tests/` | Tests that run on a PC, without a board |
 
 ## Tests
